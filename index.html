@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Youting Chen | Personal Homepage</title>
+  <meta name="description" content="Personal homepage of Youting Chen, XJTLU student - CSI205TC Networking and Distributed Computing.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="logo">YC</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#netinfo">Network Info</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+  </nav>
+
+  <header class="hero">
+    <div class="avatar">YC</div>
+    <h1>Hi, I'm <span class="accent">Youting Chen</span></h1>
+    <p class="typed" id="typed"></p>
+    <p class="sub">Student ID 2471205 · Xi'an Jiaotong-Liverpool University · Academy of AIAT</p>
+    <a class="btn" href="#projects">View my work</a>
+  </header>
+
+  <main>
+    <section id="about" class="card reveal">
+      <h2>About Me</h2>
+      <p>I am an undergraduate student at Xi'an Jiaotong-Liverpool University, interested in
+        computer networks, distributed systems and machine learning. This website was built for
+        the <strong>CSI205TC Networking and Distributed Computing</strong> coursework and is hosted
+        on <strong>GitHub Pages</strong>, which serves static content over HTTPS via a global CDN.</p>
+    </section>
+
+    <section id="skills" class="card reveal">
+      <h2>Skills</h2>
+      <div class="skill"><span>Python</span><div class="bar"><div style="--w:85%"></div></div></div>
+      <div class="skill"><span>Socket Programming (TCP/UDP)</span><div class="bar"><div style="--w:75%"></div></div></div>
+      <div class="skill"><span>Hadoop &amp; Spark</span><div class="bar"><div style="--w:65%"></div></div></div>
+      <div class="skill"><span>Machine Learning (Spark MLlib)</span><div class="bar"><div style="--w:70%"></div></div></div>
+      <div class="skill"><span>HTML / CSS / JavaScript</span><div class="bar"><div style="--w:60%"></div></div></div>
+    </section>
+
+    <section id="projects" class="reveal">
+      <h2 class="center">Coursework Projects</h2>
+      <div class="grid">
+        <article class="project"><div class="icon">📡</div><h3>Video Streaming over TCP &amp; UDP</h3>
+          <p>Python socket-based streaming with performance comparison and Wireshark analysis.</p></article>
+        <article class="project"><div class="icon">🌐</div><h3>GitHub Pages &amp; Network Analysis</h3>
+          <p>This site! Analysed with nslookup, ping, tracert and Wireshark (DNS, TCP, TLS, HTTP).</p></article>
+        <article class="project"><div class="icon">🧮</div><h3>MapReduce in Pure Python</h3>
+          <p>Map, shuffle and reduce phases implemented from scratch with multiprocessing.</p></article>
+        <article class="project"><div class="icon">🐘</div><h3>Hadoop vs Spark Word Count</h3>
+          <p>Same dataset processed by Hadoop MapReduce and Apache Spark; performance compared.</p></article>
+        <article class="project"><div class="icon">🤖</div><h3>Machine Learning with Spark MLlib</h3>
+          <p>End-to-end ML pipeline: preprocessing, training, evaluation of classifiers.</p></article>
+      </div>
+    </section>
+
+    <section id="netinfo" class="card reveal">
+      <h2>Live Network Info (from your browser)</h2>
+      <table>
+        <tr><td>Page host</td><td id="host"></td></tr>
+        <tr><td>Protocol</td><td id="proto"></td></tr>
+        <tr><td>Next-hop protocol (HTTP version)</td><td id="httpv"></td></tr>
+        <tr><td>DNS lookup time</td><td id="dns"></td></tr>
+        <tr><td>TCP + TLS connect time</td><td id="tcp"></td></tr>
+        <tr><td>Time to first byte (TTFB)</td><td id="ttfb"></td></tr>
+        <tr><td>Full page load</td><td id="load"></td></tr>
+      </table>
+      <p class="note">Values come from the browser's Navigation Timing API (performance.getEntriesByType).</p>
+    </section>
+
+    <section id="contact" class="card reveal">
+      <h2>Contact</h2>
+      <p>📧 <!-- TODO: your email --> your.email@student.xjtlu.edu.cn &nbsp;·&nbsp; 🏫 XJTLU, Suzhou, China</p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Youting Chen · Hosted on GitHub Pages</footer>
+  <script src="script.js"></script>
+</body>
+</html>
